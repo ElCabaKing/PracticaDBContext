@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DBContext.Domain/DBContext.Domain.csproj" />
+  <Project Path="DBContext.WebApi/DBContext.WebApi.csproj" />
+</Solution>
